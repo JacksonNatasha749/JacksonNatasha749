@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi everyone, I'm JacksonNatasha749 💡
 
-<!--
-**JacksonNatasha749/JacksonNatasha749** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist · Contributing to open source
 
-Here are some ideas to get you started:
+> Hi there, I'm a self-taught programmer. Trying out new frameworks. Enjoys writing Perl. Loves bouldering and photography. Speaks Lithuanian. 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Any fun fact?**
+I think naming things is the hard part.
+
+**Which languages do you speak?**
+Native Catalan, fluent Bulgarian.
+
+**What do you do?**
+I'm a data scientist. Curious developer, occasional writer. Based in Edinburgh, UK.
+
+**What do you work with?**
+C++ & Python, PHP, TypeScript & Node.js, Rust, Haskell, Scala.
+
+_Thanks for reading — feel free to look around._
